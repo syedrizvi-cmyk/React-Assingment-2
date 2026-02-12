@@ -1,13 +1,18 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
-
+import Counter from './Incrementdecrement';
+import Parent from './parent';
+import TodoList from './TodoList';
+import ToggleAuth from './ToggleAuth';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Counter/>
+    <Parent/>
+    <TodoList/>
+    <ToggleAuth/>
   </React.StrictMode>
 );
 
